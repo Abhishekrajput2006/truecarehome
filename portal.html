@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Account Center | TrueCareHome</title><meta name="description" content="Customer and service partner account access for TrueCareHome."><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#20232a;font:15px/1.5 Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}.top{background:#fff;border-bottom:1px solid #e8eaf0}.head{max-width:1120px;margin:auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:22px;font-weight:800;color:#263b68}.brand small{display:block;font-size:10px;letter-spacing:2px;color:#788196}.links{display:flex;gap:18px;font-size:14px}.wrap{max-width:1120px;margin:auto;padding:24px}.hero{padding:28px 0}.hero h1{font-size:34px;margin:8px 0}.muted{color:#737b8a}.pill{display:inline-block;background:#edf4ff;color:#3158a5;border-radius:20px;padding:4px 10px;font-size:11px;font-weight:700}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}.tabs button,.btn{border:0;border-radius:9px;padding:11px 17px;background:#e9edf5;color:#27344d;font-weight:700;cursor:pointer}.tabs button.active,.btn.primary{background:#3158a5;color:#fff}.panel{display:none;background:#fff;border:1px solid #e5e8ef;border-radius:16px;padding:24px;box-shadow:0 8px 30px #19294a0a}.panel.active{display:block}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}label{font-weight:650;font-size:13px}input,select,textarea{width:100%;border:1px solid #dfe3eb;border-radius:9px;padding:12px;font:inherit;background:#fff}textarea{min-height:85px;resize:vertical}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.btn.secondary{background:#eef1f7}.notice{padding:12px 14px;background:#f1f5ff;border-radius:10px;color:#344c7e;margin:12px 0;font-size:13px}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stat{background:#f7f8fb;border:1px solid #e9ebf0;padding:16px;border-radius:12px}.stat b{display:block;font-size:24px}.item{border:1px solid #e7e9ef;padding:14px;border-radius:12px;margin:10px 0}.item h3{margin:0 0 5px;font-size:16px}.item small{color:#707989}.hidden{display:none!important}.footer{padding:25px;text-align:center;color:#7a8190;font-size:12px}.switchline{display:flex;gap:8px;align-items:center;margin:12px 0}.switchline button{border:0;background:none;color:#3158a5;font-weight:700;cursor:pointer;padding:0}.form-note{font-size:12px;color:#7a8190}@media(max-width:700px){.wrap{padding:16px}.head{padding:12px 16px;align-items:flex-start;gap:10px;flex-direction:column}.links{gap:14px;flex-wrap:wrap}.hero h1{font-size:27px}.panel{padding:16px}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.statgrid{grid-template-columns:1fr 1fr}}
+
+/* TrueCareHome visual polish */
+.brand{min-width:0;width:190px;flex:0 0 190px;height:66px;display:flex;align-items:center;justify-content:flex-start;overflow:hidden}
+.brand img{display:block;width:100%;height:62px;object-fit:contain;object-position:left center}
+.search-icon{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:#777;stroke-width:1.8;stroke-linecap:round}
+.account-trigger svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.float-actions{position:fixed;right:22px;bottom:96px;z-index:35;display:flex;align-items:center;gap:12px}
+.book-float{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 19px;border-radius:24px;background:#172b4d;color:#fff;font-weight:750;font-size:14px;box-shadow:0 7px 22px #172b4d35;transition:.2s}
+.book-float:hover{transform:translateY(-3px);background:#0e1e38}
+.whatsapp-float{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#20c765;color:#fff;box-shadow:0 7px 22px #0003;border:3px solid #fff;transition:transform .2s}
+.whatsapp-float:hover{transform:scale(1.08)}
+.whatsapp-float svg{width:31px;height:31px;fill:currentColor}
+.booking-form{background:#fbfbfd;border:1px solid #ececf2;border-radius:18px;padding:22px;margin-top:16px}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus{outline:2px solid #d8cafa;border-color:#7545d2}
+.booking-form button{border:0;cursor:pointer;min-height:46px}
+#booking{scroll-margin-top:100px}
+@media(max-width:900px){.brand{width:150px;flex:0 0 150px;height:54px}.brand img{height:50px}.head{gap:8px}.float-actions{right:13px;bottom:82px;gap:9px}.book-float{min-height:42px;padding:0 15px;font-size:12px}.whatsapp-float{width:54px;height:54px}.whatsapp-float svg{width:29px;height:29px}.booking-form{padding:15px;border-radius:14px}}
+@media(max-width:380px){.brand{width:126px;flex-basis:126px}.account-trigger span{display:none}.account-trigger{width:40px;justify-content:center;padding:0}}
+ .brand{display:flex;align-items:center;width:185px;height:62px;flex:0 0 185px;overflow:hidden}.brand img{width:100%;height:58px;object-fit:contain;object-position:left center}@media(max-width:650px){.head{gap:10px;flex-wrap:wrap}.brand{width:145px;height:52px;flex-basis:145px}.brand img{height:49px}.links{gap:10px;font-size:12px}}
+</style><style>
+/* Final header alignment: one clean row on desktop and mobile */
+.top .head{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(8px,1.5vw,20px);height:78px;min-height:78px;padding-top:0;padding-bottom:0}
+.top .brand{width:156px;min-width:156px;max-width:156px;flex:0 0 156px;height:60px;overflow:hidden;display:flex;align-items:center}
+.top .brand img{width:100%;height:58px;display:block;object-fit:contain;object-position:left center}
+.top .location{flex:0 0 auto}
+.top .search{order:initial;flex:1 1 auto;min-width:80px;width:auto;height:44px}
+.top .account-menu{order:initial;flex:0 0 auto;margin-left:auto}
+.top .account-trigger{width:44px;height:44px;padding:0;justify-content:center;border-radius:50%}
+.top .account-trigger span{display:none}
+.top .account-trigger svg{width:20px;height:20px}
+.top .account-options{right:0}
+@media(max-width:900px){
+ .top .head{height:68px;min-height:68px;flex-wrap:nowrap;gap:8px;padding:7px 0}
+ .top .brand{width:94px;min-width:94px;max-width:94px;flex:0 0 94px;height:52px}
+ .top .brand img{height:50px;width:100%;object-fit:contain;object-position:left center}
+ .top .location{display:none}
+ .top .search{order:initial;flex:1 1 0;min-width:0;width:auto;height:40px;padding:0 10px;gap:7px}
+ .top .search input{min-width:0;width:100%;font-size:13px}
+ .top .search-icon{width:18px;height:18px;flex:0 0 18px}
+ .top .account-menu{margin-left:0;flex:0 0 38px}
+ .top .account-trigger{width:38px;height:38px;padding:0}
+ .top .account-options{top:44px;width:185px}
+}
+@media(max-width:370px){
+ .top .head{gap:6px}
+ .top .brand{width:82px;min-width:82px;max-width:82px;flex-basis:82px}
+ .top .search{padding:0 8px}
+ .top .search input{font-size:12px}
+ .top .account-menu{flex-basis:36px}
+ .top .account-trigger{width:36px;height:36px}
+}
+.promo{isolation:isolate}
+.promo-mark{position:relative;z-index:2;flex:0 0 40%;max-width:190px;min-height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:1px solid #ffffff55;border-radius:18px;background:linear-gradient(145deg,#ffffff24,#ffffff0b);box-shadow:inset 0 1px #ffffff30}
+.promo-mark span{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:#fff;color:#6d35d4;font-weight:900;font-size:21px;letter-spacing:-1px;box-shadow:0 5px 16px #39207835}
+.promo-mark b{font-size:15px;letter-spacing:-.3px;color:#fff}
+.promo-mark small{font-size:8px;letter-spacing:1.8px;color:#f0eaff;font-weight:700}
+@media(max-width:900px){.promo-mark{flex-basis:36%;min-height:108px;max-width:145px}.promo-mark span{width:42px;height:42px}.promo-mark b{font-size:12px}.promo-mark small{font-size:7px}}
+
+/* Account Center: keep role actions clearly visible on narrow screens */
+.role-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 20px;align-items:stretch}
+.role-tabs button,.role-tabs .admin-tab{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:10px 12px;line-height:1.25;white-space:normal;font-size:14px;border-radius:11px}
+.role-tabs .admin-tab{background:#172b4d;color:#fff}
+.role-tabs button:focus-visible,.role-tabs .admin-tab:focus-visible{outline:3px solid #a9bdf0;outline-offset:2px}
+@media(max-width:700px){
+ .top .head{flex-direction:row;align-items:center;justify-content:flex-start;min-height:66px;height:66px;padding:7px 16px}
+ .top .links{display:none}
+ .wrap{padding:14px 16px 28px}
+ .hero{padding:16px 0 12px}
+ .hero h1{font-size:26px;line-height:1.2;margin:9px 0}
+ .hero p{margin:8px 0}
+ .role-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0 18px}
+ .role-tabs button,.role-tabs .admin-tab{min-height:48px;padding:10px 8px;font-size:13px}
+}
+@media(max-width:360px){.role-tabs{gap:7px}.role-tabs button,.role-tabs .admin-tab{font-size:12px;padding:9px 6px}}
+</style></head><body><header class="top"><div class="head"><a class="brand" href="index.html" aria-label="TrueCareHome home"><img src="assets/truecarehome-logo-tight.webp" alt="TrueCareHome"></a><nav class="links"><a href="index.html">Home</a><a href="repair.html">Repair</a><a href="beauty.html">Beauty</a><a href="cleaning.html">Cleaning</a><a href="admin.html">Admin</a></nav></div></header><main class="wrap"><div class="hero"><span class="pill">TRUECAREHOME ACCOUNT CENTER</span><h1>Welcome to TrueCareHome</h1><p class="muted">Sign in or create an account to manage services and bookings.</p></div><div class="tabs role-tabs" aria-label="Choose account type"><button class="active" type="button" data-tab="customer">Customer Login</button><button type="button" data-tab="worker">Worker Login</button><button type="button" data-tab="workerApply">Become a Partner</button><a class="btn admin-tab" href="admin.html">Admin Login</a></div>
+<section id="customer" class="panel active"><h2>Customer account</h2><div id="customerAuth"><div class="tabs"><button class="active" type="button" data-auth="customerLogin">Login</button><button type="button" data-auth="customerCreate">Create account</button></div><form id="customerLogin" class="grid auth-form"><div class="field full"><label>Email or mobile number</label><input name="identity" required placeholder="Email address or 10-digit mobile"></div><div class="field full"><label>Password</label><input name="password" type="password" required minlength="8" placeholder="Enter your password"></div><div class="field full actions"><button class="btn primary">Login to account</button></div></form><form id="customerCreate" class="grid auth-form hidden"><div class="field"><label>Full name</label><input name="name" required placeholder="Your full name"></div><div class="field"><label>Mobile number</label><input name="phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"></div><div class="field"><label>Email address</label><input name="email" type="email" required placeholder="you@example.com"></div><div class="field"><label>Create password</label><input name="password" type="password" required minlength="8" placeholder="At least 8 characters"></div><div class="field full"><label>Saved address</label><textarea name="address" placeholder="House / street, area, city, PIN"></textarea></div><div class="field"><label>Address label</label><select name="addressType"><option>Home</option><option>Office</option><option>Other</option></select></div><div class="field full actions"><button class="btn primary">Create customer account</button></div></form></div><div id="customerDash" class="hidden"><div class="statgrid"><div class="stat"><b id="customerCount">0</b><span>My bookings</span></div><div class="stat"><b id="customerActive">0</b><span>Active bookings</span></div><div class="stat"><b>✓</b><span>Profile active</span></div></div><h3>My bookings & history</h3><div id="customerBookings"></div><button class="btn secondary" id="customerLogout">Log out</button></div></section>
+<section id="worker" class="panel"><h2>Service partner login</h2><div id="workerAuth"><form id="workerLogin" class="grid"><div class="field full"><label>Email or mobile number</label><input name="identity" required placeholder="Registered email or mobile"></div><div class="field full"><label>Password</label><input name="password" type="password" required minlength="8" placeholder="Your account password"></div><div class="field full actions"><button class="btn primary">Login to partner dashboard</button><button type="button" class="btn secondary" data-goto="workerApply">Create partner account</button></div></form></div><div id="workerDash" class="hidden"><div class="statgrid"><div class="stat"><b id="workerStatus">Offline</b><span>Availability</span></div><div class="stat"><b id="workerJobs">0</b><span>Assigned jobs</span></div><div class="stat"><b id="workerEarnings">₹0</b><span>Completed earnings</span></div></div><button class="btn primary" id="availabilityBtn">Go Online</button><h3>Booking requests & assigned work</h3><div id="workerBookings"></div><button class="btn secondary" id="workerLogout">Log out</button></div></section>
+<section id="workerApply" class="panel"><h2>Become a TrueCareHome service partner</h2><p class="muted">Create your partner account and submit your professional details for review.</p><form id="partnerForm" class="grid"><div class="field"><label>Full name</label><input name="name" required></div><div class="field"><label>Mobile number</label><input name="phone" required pattern="[0-9]{10}" maxlength="10"></div><div class="field"><label>Email address</label><input name="email" type="email" required></div><div class="field"><label>Create password</label><input name="password" type="password" required minlength="8"></div><div class="field"><label>City</label><input name="city" required placeholder="Your city"></div><div class="field"><label>Work area / PIN code</label><input name="area" required></div><div class="field"><label>Category</label><select name="category" required><option value="">Select category</option><option>Plumber</option><option>Electrician</option><option>AC Technician</option><option>Carpenter</option><option>Painter</option><option>Cleaner</option><option>Beautician</option><option>Salon & Massage</option><option>Appliance Repair</option><option>Other</option></select></div><div class="field"><label>Skills / services</label><input name="skills" required placeholder="e.g. tap repair, wiring, AC servicing"></div><div class="field"><label>Experience (years)</label><input name="experience" type="number" min="0" max="60" required></div><div class="field"><label>Expected visit charge (₹)</label><input name="rate" type="number" min="0" required></div><div class="field"><label>ID proof type</label><select name="idType"><option>Aadhaar</option><option>PAN</option><option>Voter ID</option><option>Driving Licence</option><option>Other</option></select></div><div class="field"><label>Upload ID proof</label><input name="idFile" type="file" accept="image/*,.pdf" required></div><div class="field"><label>Upload profile photo</label><input name="photo" type="file" accept="image/*"></div><div class="field"><label>UPI ID (optional)</label><input name="payment" placeholder="name@bank"></div><div class="field full"><label>About your work</label><textarea name="about" placeholder="Tell customers about your experience"></textarea></div><div class="field full form-note">Your application will be reviewed before partner access is activated.</div><div class="field full actions"><button class="btn primary">Create account & submit application</button></div></form><div id="applySuccess" class="notice hidden"></div></section>
+</main><footer class="footer">© 2026 TrueCareHome. All rights reserved.</footer><script src="assets/portal.js"></script></body></html>
